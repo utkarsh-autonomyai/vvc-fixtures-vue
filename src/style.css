@@ -1,0 +1,46 @@
+:root {
+  --brand: rgb(90, 30, 200);
+  font: 16px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #1c1c1e;
+  background: #fafafa;
+}
+
+body {
+  margin: 0;
+}
+
+code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.85em;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #ececf0;
+}
+
+button {
+  padding: 6px 14px;
+  border: 1px solid #cbcbd4;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* (ii) a rule nested inside @media (min-width:1px) */
+@media (min-width: 1px) {
+  .media-letterspaced {
+    letter-spacing: 2px;
+  }
+}
+
+/* (iii) color driven by a CSS custom property */
+.brand-text {
+  color: var(--brand);
+}
+
+/* (v) an element sized in rem units */
+.wide-block {
+  width: 40rem;
+  padding: 12px;
+  background: #eef0ff;
+  border-radius: 6px;
+}
